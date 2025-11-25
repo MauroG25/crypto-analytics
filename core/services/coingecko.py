@@ -23,7 +23,7 @@ def fetch_market_chart(coingecko_id: str, vs_currency: str = "usd", days: int = 
 
 def upsert_prices(asset: Asset, df: pd.DataFrame):
     """
-    Inserta o actualiza precios en la base de datos.
+    Inserta o actualiza precios en la base de datos.a
     """
     created = 0
     for _, row in df.iterrows():
