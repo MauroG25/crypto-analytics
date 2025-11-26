@@ -17,13 +17,13 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
-from api.views import PriceViewset
+from api.views import PriceViewset, PredictionViewSet
 
 # Creamos el router
 router = DefaultRouter()
 # Registramos el ViewSet de precios
 router.register(r'prices', PriceViewset, basename='prices')
-
+router.register(r'predictions', PredictionViewSet, basename='predictions')
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include(router.urls)),
